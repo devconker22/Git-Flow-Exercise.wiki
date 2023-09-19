@@ -50,7 +50,7 @@ git flow feature checkout [<name|nameprefix>]
 git flow feature pull <remote> [<name>]
 ```
 ## Descripción de los algoritmos.
-Existen varios algoritmos de ordenamiento, cada uno con sus propias características y eficiencia en términos de tiempo y espacio. A continuación, te mencionaré algunos de los algoritmos de ordenamiento más comunes:
+
 
 1. **Bubble Sort (Ordenamiento de burbuja)**: Este es un algoritmo simple que recorre la lista repetidamente y compara elementos adyacentes, intercambiándolos si están en el orden incorrecto. Aunque es fácil de entender, no es eficiente en términos de tiempo y generalmente no se utiliza en aplicaciones prácticas para conjuntos de datos grandes.
 
@@ -67,5 +67,3 @@ Existen varios algoritmos de ordenamiento, cada uno con sus propias característ
 7. **Counting Sort (Ordenamiento por cuenta)**: Este algoritmo es adecuado para conjuntos de datos con valores enteros dentro de un rango específico. Cuenta la frecuencia de cada elemento y utiliza esa información para ordenar los elementos. Es eficiente cuando se cumplen sus condiciones de uso.
 
 8. **Radix Sort (Ordenamiento por raíz)**: Radix Sort es útil para ordenar números enteros o cadenas alfabéticas. Se basa en la idea de ordenar los elementos por sus dígitos o caracteres más significativos y luego combinarlos. Es eficiente para conjuntos de datos grandes y tiene una complejidad de tiempo lineal.
-
-Estos son algunos de los algoritmos de ordenamiento más comunes, y cada uno tiene sus ventajas y desventajas. La elección del algoritmo adecuado depende del tamaño del conjunto de datos, la estabilidad requerida y otros factores específicos del problema que estás resolviendo.
