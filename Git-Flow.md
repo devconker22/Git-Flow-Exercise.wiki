@@ -26,7 +26,7 @@ Este repo está destinado a enseñar los comandos básicos de git-flow.
 Comandos git para copiar y sincronizar un repo remoto hacia local.
 Se requiere instalar [gitflow](https://github.com/nvie/gitflow).
 ```bash
-git clone https://github.com/helttonrl/exercism.git
+git clone https://github.com/devconker22/Git-Flow-Exercise.git
 git checkout develop
 git pull origin develop
 git branch -a
