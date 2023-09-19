@@ -1,6 +1,7 @@
 Este repo está destinado a enseñar los comandos básicos de git-flow.
 ## Git-Flow
-![](https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=1217)
+
+![gitflow](https://alb3rtoalonsocom.files.wordpress.com/2020/08/devops_0.jpg)
 
 ## Git
 Comandos git para copiar y sincronizar un repo remoto hacia local.
